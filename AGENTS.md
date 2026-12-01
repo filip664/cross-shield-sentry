@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Simulation architecture
+- Keep all scenarios browser-local and operate only on fictional file records; the studio must never access, encrypt, delete, or lock real files or accept real payments.
+- Keep scenario constants and pure validation in a client-safe library and the interactive studio in a dedicated component so the route owns only metadata and composition.
